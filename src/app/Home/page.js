@@ -16,12 +16,12 @@ const cards = [
   bgImage: "/image/next.jpg",
   accent: "from-cyan-500/20 to-blue-600/20 border-cyan-400/30",
 },
-  {
+ {
     id: 2,
     tag: "02 — PROJECTS",
     title: "Selected Works",
     description:
-      "A curated collection of full-stack platforms, dashboards, and web solutions crafted with clean architecture.",
+      "Highlighting my most comprehensive end-to-end projects, built with scalable architecture and modern web technologies.",
     href: "/myProject",
     bgImage: "/image/project.jpg",
     accent: "from-cyan-500/20 to-blue-600/20 border-cyan-400/30",
@@ -31,7 +31,7 @@ const cards = [
     tag: "03 — CONTACT",
     title: "Let's Work Together",
     description:
-      "Open to freelance opportunities, collaborations, and engineering roles. Reach out to discuss your next idea.",
+      "Ready to bring your vision to life? Get in touch to build a complete, custom-tailored website from scratch.",
     href: "/contact",
     bgImage: "/image/skills1.jpg",
     accent: "from-cyan-500/20 to-blue-600/20 border-cyan-400/30",
@@ -73,7 +73,6 @@ export default function Home() {
       dir="ltr"
       className="relative min-h-screen bg-neutral-950 text-gray-200 flex items-center justify-center p-6 md:p-12 overflow-hidden"
     >
-      {/* طبقة الخلفية الشفافة فوق سواد صريح بدون أي أبيض */}
       <div
         className="pointer-events-none absolute inset-0 bg-cover bg-center bg-no-repeat opacity-50"
         style={{
