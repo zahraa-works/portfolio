@@ -49,7 +49,7 @@ export default function AboutMePage() {
             <div className="relative w-40 h-40 md:w-44 md:h-44 rounded-2xl p-1 bg-gradient-to-tr from-cyan-400/70 via-blue-500/40 to-neutral-800 shadow-lg shadow-cyan-500/10 mb-6">
               <div className="relative w-full h-full rounded-2xl overflow-hidden bg-neutral-950">
                 <Image
-                  src="/image/prof.jpeg"
+                  src="/image/prof1.jpeg"
                   alt="Al-Zahraa Mohammad"
                   fill
                   priority

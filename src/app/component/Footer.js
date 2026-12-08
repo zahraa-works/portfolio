@@ -18,7 +18,7 @@ export default function Footer() {
       </a>
 
       <a
-        href="https://www.linkedin.com/in/your-profile"
+        href="www.linkedin.com/in/zahraa-mhmd-558779438"
         target="_blank"
         rel="noopener noreferrer"
         aria-label="LinkedIn"
